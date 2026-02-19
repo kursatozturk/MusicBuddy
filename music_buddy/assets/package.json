@@ -1,0 +1,8 @@
+{
+  "name": "music_buddy_assets",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "abcjs": "^6.4.0"
+  }
+}

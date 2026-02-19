@@ -1,0 +1,6 @@
+{
+    "is_onnx": true,
+    "model": {
+        "type": "CFNaiveMelPEONNX"
+    }
+}
